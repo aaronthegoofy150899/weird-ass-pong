@@ -1,0 +1,24 @@
+6d3b77f294a95ad2bb592a87da89201d
+::res://::1797191454
+backround.png::CompressedTexture2D::95688540892754777::1796848658::1796848658::1::::<><><>0<>0<>ed2c2e6d99d9030f71f8ab464d1a438e<>res://.godot/imported/backround.png-9127a740e8a243b2ab11236ac88eb31a.ctex::
+ball.png::CompressedTexture2D::7511776213459831152::1796848317::1796848317::1::::<><><>0<>0<>6cba2bbcf011c1906e7dfe93b4704e60<>res://.godot/imported/ball.png-9a4ca347acb7532f6ae347744a6b04f7.ctex::
+export_presets.cfg::TextFile::-1::1796848795::0::1::::<><><>0<>0<><>::
+head.png::CompressedTexture2D::2725710328677922500::1796845983::1796845984::1::::<><><>0<>0<>2931e4a2340c226969ddbd35e398b9cd<>res://.godot/imported/head.png-0428d563356e710cdcd7f6194063b110.ctex::
+mouth.png::CompressedTexture2D::907783488166098353::1796846012::1796846013::1::::<><><>0<>0<>2a113bf4374c7fde45797b3767f2ffdb<>res://.godot/imported/mouth.png-f500d07890ae39ae27067cb9d1c9768c.ctex::
+ping pong boy.png::CompressedTexture2D::8281951011517556952::1796837577::1796837578::1::::<><><>0<>0<>b07df76f2fbec388a2aba4f060dba8a6<>res://.godot/imported/ping pong boy.png-8d6b953e7b9732ab26bb19f199a3bcdf.ctex::
+::res://scenes/::1796848694
+ball.tscn::PackedScene::2498085066955171539::1796848394::0::1::::<><><>0<>0<><>::uid://bbsggwo45qyvg::::res://scripts/ball.gd<>uid://dfa04en02drhw::::res://ball.png
+main.tscn::PackedScene::1772087979596330708::1796848694::0::1::::<><><>0<>0<><>::uid://qfu5cmac2hks::::res://scripts/main.gd<>uid://dstgs35s07qkj::::res://scenes/paddle.tscn<>uid://bml8gubd2phh::::res://backround.png<>uid://bbuddjciowka2::::res://scenes/ball.tscn
+paddle.tscn::PackedScene::8462282377988367853::1796847611::0::1::::<><><>0<>0<><>::uid://264tydvcfs2m::::res://scripts/paddle.gd<>uid://m60cdadpmkkf::::res://mouth.png<>uid://be3mby24sc3u3::::res://head.png
+::res://scripts/::1796847509
+ball.gd::GDScript::2494144522123577264::1796847184::0::1::::<>CharacterBody2D<><>0<>0<><>::
+main.gd::GDScript::1134611424239388794::1796841383::0::1::::<>Node2D<><>0<>0<><>::
+paddle.gd::GDScript::1960890477628999442::1796847509::0::1::::<>CharacterBody2D<><>0<>0<><>::
+::res://sprites/::1796839099
+ball.png::CompressedTexture2D::4879019258381623078::1796837279::1796837288::1::::<><><>0<>0<>05281881f7abe171210bcc9a39250e10<>res://.godot/imported/ball.png-dbfca04ee0bd630c71df985dd5b09bcc.ctex::
+dial.png::CompressedTexture2D::5386808469692666650::1796839099::1796839099::1::::<><><>0<>0<>8fad7fc93697aea3662351e7418be306<>res://.godot/imported/dial.png-a243ab30427fad52032f07a29de7102c.ctex::
+paddle.png::CompressedTexture2D::8223248389744372899::1796837279::1796837288::1::::<><><>0<>0<>d3de9f04da918237129f93b9ac0c3653<>res://.godot/imported/paddle.png-b1797fd13aedff7ea2d02e9071986fb0.ctex::
+::res://weird ass pong export/::1796848872
+freaky ahh pong.apple-touch-icon.png::CompressedTexture2D::2654406874139378440::1796848795::1796848872::1::::<><><>0<>0<>ee2c4dee5cf76baa18cd4c92923d6694<>res://.godot/imported/freaky ahh pong.apple-touch-icon.png-87eba4996bba209ab329c88e249111b5.ctex::
+freaky ahh pong.icon.png::CompressedTexture2D::7945495923981913487::1796848795::1796848872::1::::<><><>0<>0<>f1ed113ed2effaf96aaa635fce2efb10<>res://.godot/imported/freaky ahh pong.icon.png-6a68eb054cdeacc7eb46a29a5fcb3943.ctex::
+freaky ahh pong.png::CompressedTexture2D::7408697347031948924::1796848795::1796848872::1::::<><><>0<>0<>7de9549b464499cd7a5af93a2f2b650c<>res://.godot/imported/freaky ahh pong.png-19665a6829220a30993cf870ed4ee490.ctex::

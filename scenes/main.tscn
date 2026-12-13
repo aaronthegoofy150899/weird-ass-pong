@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://0ioba21v8ggy"]
+
+[ext_resource type="Script" uid="uid://qfu5cmac2hks" path="res://scripts/main.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dstgs35s07qkj" path="res://scenes/paddle.tscn" id="2"]
+[ext_resource type="Texture2D" uid="uid://bml8gubd2phh" path="res://backround.png" id="2_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://bbuddjciowka2" path="res://scenes/ball.tscn" id="3"]
+
+[sub_resource type="RectangleShape2D" id="1"]
+size = Vector2(768, 20)
+
+[node name="Main" type="Node2D" unique_id=169166603]
+script = ExtResource("1")
+
+[node name="Backround" type="Sprite2D" parent="." unique_id=220614836]
+z_index = -3
+position = Vector2(384, 192)
+texture = ExtResource("2_jyhfs")
+
+[node name="WallTop" type="StaticBody2D" parent="." unique_id=754510184]
+position = Vector2(384, -10)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallTop" unique_id=2100137911]
+shape = SubResource("1")
+
+[node name="WallBottom" type="StaticBody2D" parent="." unique_id=728832069]
+position = Vector2(384, 394)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallBottom" unique_id=271433172]
+shape = SubResource("1")
+
+[node name="Ball" parent="." unique_id=43161996 instance=ExtResource("3")]
+position = Vector2(384, 192)
+
+[node name="Player" parent="." unique_id=75705527 instance=ExtResource("2")]
+position = Vector2(45, 192)
+
+[node name="CPU" parent="." unique_id=1476595433 instance=ExtResource("2")]
+position = Vector2(723, 192)
+controller = 1
+ball_path = NodePath("../Ball")
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=2053143001]
+
+[node name="PlayerScore" type="Label" parent="UI" unique_id=1285950986]
+offset_left = 292.0
+offset_top = 16.0
+offset_right = 372.0
+offset_bottom = 72.0
+theme_override_font_sizes/font_size = 40
+text = "0"
+horizontal_alignment = 1
+
+[node name="AiScore" type="Label" parent="UI" unique_id=429720742]
+offset_left = 396.0
+offset_top = 16.0
+offset_right = 476.0
+offset_bottom = 72.0
+theme_override_font_sizes/font_size = 40
+text = "0"
+horizontal_alignment = 1

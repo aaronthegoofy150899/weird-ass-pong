@@ -1,0 +1,4 @@
+res://scenes/main.tscn
+res://scripts/ball.gd
+res://scripts/main.gd
+res://scripts/paddle.gd
